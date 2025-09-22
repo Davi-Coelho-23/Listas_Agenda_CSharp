@@ -1,0 +1,14 @@
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\bin\Debug\net9.0\Listas_Agenda.exe
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\bin\Debug\net9.0\Listas_Agenda.deps.json
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\bin\Debug\net9.0\Listas_Agenda.runtimeconfig.json
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\bin\Debug\net9.0\Listas_Agenda.dll
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\bin\Debug\net9.0\Listas_Agenda.pdb
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.AssemblyInfoInputs.cache
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.AssemblyInfo.cs
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.csproj.CoreCompileInputs.cache
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.dll
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\refint\Listas_Agenda.dll
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.pdb
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\Listas_Agenda.genruntimeconfig.cache
+C:\Users\davic\RiderProjects\Listas_Agenda\Listas_Agenda\obj\Debug\net9.0\ref\Listas_Agenda.dll
